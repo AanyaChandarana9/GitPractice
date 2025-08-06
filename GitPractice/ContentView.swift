@@ -14,14 +14,12 @@ struct ContentView: View {
                 .imageScale(.large)
                 .foregroundStyle(.tint)
             Text("Hello, world!")
-            Text("This is Change 1")
-            Text("Hi")
-            Text("Hello")
-                .padding()
+            Text("Hello!")
         }
+        .padding()
     }
-    
-    #review {
-        ContentView()
-    }
+}
+
+#Preview {
+    ContentView()
 }
